@@ -1,0 +1,23 @@
+{
+  "name": "js-shared-lexical-environment-benchmark",
+  "version": "1.0.0",
+  "description": "Benchmark: shared lexical environment vs closure alternatives",
+  "license": "MIT",
+  "scripts": {
+    "benchmark": "bun run-benchmark.mjs",
+    "benchmark:node": "node --expose-gc benchmark/run.js --suite --repeats 5 --instances 30 --payload-size 200000 --invocations 120000 --output results/node.json",
+    "benchmark:bun": "bun benchmark/run.js --suite --repeats 5 --instances 30 --payload-size 200000 --invocations 120000 --output results/bun.json",
+    "list": "node --expose-gc benchmark/run.js --list"
+  },
+  "keywords": [
+    "benchmark",
+    "closure",
+    "lexical-environment",
+    "performance",
+    "memory"
+  ],
+  "engines": {
+    "node": ">=18.0.0",
+    "bun": ">=1.0.0"
+  }
+}

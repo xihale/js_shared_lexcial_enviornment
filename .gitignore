@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+
+# Benchmark results (optional - uncomment if you don't want to track results)
+# results/*.json
+
+# Generated reports
+results/benchmark-report.md
+benchmark-report.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun.lockb
