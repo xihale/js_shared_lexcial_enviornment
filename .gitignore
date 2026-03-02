@@ -1,8 +1,8 @@
 # Node modules
 node_modules/
 
-# Benchmark results (optional - uncomment if you don't want to track results)
-# results/*.json
+# Benchmark results
+results/
 
 # Generated reports
 results/benchmark-report.md
